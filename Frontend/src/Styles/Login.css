@@ -1,0 +1,219 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    gap: 60px;
+    background: linear-gradient(to right, var(--primary-bg) 0%, var(--primary-bg) 70%, var(--white-bg) 40%, var(--white-bg) 100%);
+}
+
+.login-cartoons {
+    position: relative;
+    width: 480px;
+    height: 480px;
+    margin-left: 0px;
+}
+
+.cartoon1, .cartoon2, .cartoon3, .cartoon4 {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 20px 0px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.cartoon1 { top: -10%; left: -10%; rotate: -25deg; }
+.cartoon2 { bottom: 70%; left: 50%; rotate: 20deg; }
+.cartoon3 { top: 50%; left: -20%; rotate: 10deg; }
+.cartoon4 { top: 45%; left: 45%; rotate: -10deg; }
+
+.cartoon1:hover, .cartoon2:hover, .cartoon3:hover, .cartoon4:hover {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+.cartoon1 img, .cartoon2 img, .cartoon3 img, .cartoon4 img {
+    width: 90%;
+    height: 90%;
+    border-radius: 12px;
+}
+.login-form-container, .register-form-container {
+    background: var(--white-bg);
+    padding: 40px 32px;
+    border-radius: 18px;
+    box-shadow: rgba(0,0,0,0.25) 0px 2px 6px 0px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 370px;
+    width: 100%;
+    padding: 48px 36px 36px 36px;
+    border-radius: 22px;
+    background: var(--white-bg);
+    box-shadow: 0 6px 32px 0 rgba(0,0,0,0.13);
+    position: relative;
+}
+
+.register-form-container{
+    background: var(--white-bg);
+    border-radius: 18px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 370px;
+    width: 100%;
+    max-height: 80vh;
+    padding: 30px;
+    border-radius: 22px;
+    background: var(--white-bg);
+    box-shadow: 0 6px 32px 0 rgba(0,0,0,0.13);
+    position: relative;
+    .login-form{
+        width: 100%;
+    }
+}
+
+.login-form-container .login-form {
+    width: 100%;
+    & button{
+        margin-top: 24px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: background 0.2s, transform 0.2s;
+    }
+}
+
+.login-title {
+    margin-bottom: 10px;
+    color: var(--primary-bg);
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.login-subtitle {
+    margin-bottom: 26px;
+    color: #666;
+    font-size: 1.05rem;
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 24px;
+    color: #333;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    margin-bottom: 6px;
+    color: #555;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    color: #555;
+    font-size: 15px;
+}
+
+.form-input,
+.form-group input {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+    color: var(--primary-bg);
+    background: #f9f9f9;
+}
+
+.form-input:focus,
+.form-group input:focus {
+    border-color: var(--primary-bg);
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px 0;
+    background: var(--primary-bg);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.enhanced-login-button {
+    box-shadow: 0 2px 12px 0 rgba(0,0,0,0.07);
+}
+
+.login-button:hover {
+    transform: scale3d(1.05, 1.05, 0.5);
+}
+
+.register-prompt {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+}
+
+.register-prompt a {
+    color: var(--primary-bg);
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.register-link {
+    color: var(--primary-bg);
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.register-link:hover {
+    color: #0056b3;
+}
+
+.disabled-button{
+    background: #ccc;
+    cursor: not-allowed;
+    color: #666;
+    margin-top: 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.2s;
+    width: 100%;
+}

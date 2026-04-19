@@ -1,0 +1,202 @@
+.my-questions-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #f9f9fb;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.question-item {
+    background: #fff;
+    border: 1px solid #e3e3e8;
+    border-radius: 8px;
+    padding: 20px 18px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.question-item:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    border-color: #b3b3c0;
+}
+
+.question-item-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    color: #2d2d3a;
+}
+
+.question-item-content p {
+    margin: 0;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.question-item-action {
+    display: flex;
+    gap: 24px;
+    font-size: 0.98rem;
+    color: #666;
+    border-top: 1px solid #ececf2;
+    padding-top: 10px;
+    flex-wrap: wrap;
+}
+
+.question-item-action span:first-child, .question-item-action span:nth-child(2), .question-item-action span:nth-child(3) {
+    background: #f3f3f8;
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+
+.my-questions-container > p {
+    text-align: center;
+    color: #888;
+    font-size: 1.1rem;
+    margin: 40px 0;
+}
+
+.questioncard-icons > img{
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+}
+/* Background blur overlay for popup */
+.edit-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(60, 60, 80, 0.18);
+    backdrop-filter: blur(6px);
+    z-index: 999;
+}
+
+/* Popup styles */
+.edit-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    padding: 32px 28px;
+    z-index: 1000;
+    min-width: 340px;
+    max-width: 90vw;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border: 1px solid #e3e3e8;
+}
+
+.edit-popup h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.3rem;
+    color: #2d2d3a;
+    text-align: center;
+}
+
+.edit-popup input,
+.edit-popup textarea {
+    padding: 10px 12px;
+    border: 1px solid #d3d3e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f7f7fa;
+    resize: vertical;
+    margin-bottom: 8px;
+    transition: border-color 0.2s;
+    color: black;
+}
+
+.edit-popup textarea {
+    min-height: 100px;
+    font-family: inherit;
+    line-height: 1.4;
+    max-height: 200px;
+    overflow-y: auto;
+    resize: none;
+}
+
+.edit-popup input:focus,
+.edit-popup textarea:focus {
+    border-color: var(--primary-bg);
+    outline: none;
+    background: #fff;
+    color: #444;
+}
+
+.edit-popup-actions {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.edit-popup-actions > div {
+    background: var(--primary-bg);
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px 28px;
+    font-size: 1.05rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(122,122,214,0.08);
+    transition: background 0.2s;
+    border: none;
+    text-align: center;
+    min-width: 90px;
+}
+
+.edit-popup-actions > div:hover {
+    background: white;
+    color: var(--primary-bg);
+    border: 1px solid var(--primary-bg);
+}
+
+.edit-popup-actions > div:last-child {
+    background: #e3e3e8;
+    color: #444;
+}
+
+.edit-popup-actions > div:last-child:hover {
+    background: #c3c3d0;
+}
+
+.my-questions-post-question {
+    .post-question{
+        position: absolute;
+        top: 100px;
+        left: calc(100% - width);
+        right: 20px;
+        margin: 0 auto;
+        /* width: 100%; */
+        max-width: 400px;
+    }
+}
+
+.no-questions-message {
+    text-align: center;
+    color: #666;
+    font-size: 1.2rem;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.no-questions-image {
+    width: 300px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}

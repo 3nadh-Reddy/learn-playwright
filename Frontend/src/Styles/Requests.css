@@ -1,0 +1,121 @@
+.requests-admin {
+    padding: 32px;
+    background: #f8fafc;
+    min-height: 100vh;
+    margin: -2% 0 5% 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.requests-table th, .requests-table td {
+    padding: 16px 12px;
+    text-align: left;
+}
+
+.requests-table th {
+    background: #e3e8ee;
+    color: #374151;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #d1d5db;
+}
+
+.requests-table tr {
+    transition: background 0.2s;
+}
+
+.requests-table tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.requests-table td {
+    color: #4b5563;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+}
+
+.requests-table select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    color: #374151;
+    font-size: 1rem;
+    margin-right: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.requests-table select:focus {
+    border-color: #2563eb;
+}
+
+.requests-table button {
+    padding: 7px 18px;
+    border-radius: 6px;
+    border: none;
+    background: linear-gradient(90deg, #2563eb 0%, #60a5fa 100%);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(37,99,235,0.08);
+}
+
+.requests-table button:disabled {
+    background: #d1d5db;
+    color: #6b7280;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.search-bar{
+    position: absolute;
+    left: 5%;
+    top: 12vh;
+    & input {
+        width: 300px;
+        padding: 10px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        font-size: 1rem;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+}
+
+.no-users {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.no-users img {
+    margin-top: 20px;
+    width: 500px;
+    height: 400px;
+    opacity: 0.7;
+    border-radius: 50%;
+}
+
+@media (max-width: 900px) {
+    .requests-table th, .requests-table td {
+        padding: 10px 6px;
+        font-size: 0.95rem;
+    }
+    .requests-admin {
+        padding: 12px;
+    }
+}

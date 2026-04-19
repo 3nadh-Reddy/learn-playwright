@@ -1,0 +1,123 @@
+.public-question-container {
+    max-width: 800px;
+    height: max(80vh, max-content);
+    margin: 10vh auto 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 32px 24px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.answer-here {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: right;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.answer-here button {
+    background: var(--primary-bg);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.answer-here button:hover, .admin-question-status:hover {
+    background: linear-gradient(90deg, var(--secondary-bg), var(--ternary-bg));
+}
+
+.admin-question-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+    background: var(--primary-bg);
+    color: #fff;
+    border: none;
+    padding: 0 20px !important;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    position: absolute;
+    top: -5%;
+}
+
+.add-answer-form {
+    background: #f3f4f6;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.add-answer-form textarea {
+    resize: vertical;
+    min-height: 80px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+    transition: border 0.2s;
+    color: var(--primary-bg);
+}
+
+.add-answer-form textarea:focus {
+    border-color: var(--primary-bg);
+    outline: none;
+}
+
+.add-answer-form button {
+    background: var(--primary-bg);
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.add-answer-form button:last-child {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.add-answer-form button:hover:not(:last-child) {
+    background: linear-gradient(90deg, var(--secondary-bg), var(--ternary-bg));
+}
+
+.add-answer-form button:last-child:hover {
+    background: #d1d5db;
+}
+
+.answers-section {
+    margin-top: 32px;
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.answers-section h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: var(--primary-bg);
+}
+
+.answers-section p {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-top: 12px;
+}

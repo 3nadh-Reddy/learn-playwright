@@ -1,0 +1,203 @@
+.user-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: first baseline;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0 0.5rem;
+}
+.user-profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background: #f9fbfd;
+    border-radius: 18px;
+    box-shadow: 0 6px 32px rgba(79,140,255,0.10);
+    padding: 2rem;
+    width: 340px;
+    margin: 2.5rem auto;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    position: relative;
+}
+
+.user-profile-actions {
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-end;
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+}
+
+.user-profile-actions > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf2ff;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    transition: background 0.2s;
+}
+
+.user-profile-actions > div:hover {
+    background: #d6e6ff;
+    cursor: pointer;
+}
+
+.user-profile-actions img {
+    width: 20px;
+    height: 20px;
+}
+
+.user-profile-actions form {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(79,140,255,0.10);
+    padding: 1.2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    width: 400px;
+    position: fixed;
+    top: 55%;
+    left: 50%;
+    transform: translate(-60%, -50%);
+    z-index: 3;
+}
+
+.user-profile-actions form > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.user-profile-actions form label {
+    font-weight: 600;
+    color: var(--secondary-bg);
+    margin-bottom: 0.1rem;
+    font-size: 1rem;
+}
+
+.user-profile-actions form input,
+.user-profile-actions form select {
+    padding: 0.45rem 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #b6d0ff;
+    font-size: 1rem;
+    margin-top: 0.05rem;
+    background: #f4f8ff;
+    color: var(--primary-bg);
+    transition: border 0.2s;
+}
+
+.user-profile-actions form input:focus,
+.user-profile-actions form select:focus {
+    border-color: #4f8cff;
+    outline: none;
+}
+
+.user-profile-actions .card-actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 0.7rem;
+    margin-top: 0.6rem;
+}
+
+.user-profile-actions .card-actions > div {
+    background: var(--primary-bg);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    box-shadow: 0 1px 6px rgba(79,140,255,0.08);
+    text-align: center;
+}
+
+.user-profile-actions .card-actions > div:hover {
+    background: linear-gradient(90deg, var(--secondary-bg) 0%, var(--ternary-bg) 100%);
+}
+
+.user-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.user-profile-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary-bg);
+    box-shadow: 0 2px 12px rgba(79,140,255,0.18);
+    background: #eaf2ff;
+    margin-bottom: 0.5rem;
+}
+
+.user-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: first baseline;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0 0.5rem;
+}
+
+.user-details span img {
+    width: 20px;
+    height: 20px;
+}
+
+.user-name {
+    margin: 0 0 0.3rem 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--secondary-bg);
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user-bio {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--secondary-bg);
+    line-height: 1.5;
+    font-style: italic;
+    max-width: 230px;
+    word-break: break-word;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 6px;
+    padding: 0.3rem 0.6rem;
+}
+
+.user-bio b {
+    font-style: normal;
+    color: var(--primary-bg);
+    font-weight: 600;
+    margin-right: 0.2em;
+}
+
+.user-bio span,
+.user-name span {
+    font-style: normal;
+    font-size: 1.2em;
+    margin-right: 0.4em;
+    vertical-align: middle;
+}
